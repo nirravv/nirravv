@@ -47,15 +47,6 @@ My fixes and features have been accepted into projects used by thousands of deve
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,git,github,postman,vscode,figma&perline=12" alt="MongoDB, MySQL, Firebase, Git, GitHub, Postman, VS Code, Figma" />
 </p>
 
-## Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nirravv&theme=github_dark" />
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=nirravv&theme=default" alt="Nirav's GitHub activity over the past year" />
-  </picture>
-</p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nirravv/nirravv/output/github-contribution-grid-snake-dark.svg" />
