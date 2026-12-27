@@ -10,10 +10,16 @@
 
 ## What I do
 
-| | |
-| --- | --- |
-| **Infrastructure and cloud**<br/>Linux and Windows servers, Docker, Kubernetes, AWS, Azure, GCP | **Security and networks**<br/>Firewalls, VPNs, server hardening, Cisco, Ubiquiti, MikroTik |
-| **Web and custom software**<br/>Websites, web apps and automation in Python and JavaScript | **Business IT**<br/>Email and Office 365, web hosting, ongoing server management |
+<table>
+  <tr>
+    <td width="50%"><b>Infrastructure and cloud</b><br/>Linux and Windows servers, Docker, Kubernetes, AWS, Azure, GCP</td>
+    <td width="50%"><b>Security and networks</b><br/>Firewalls, VPNs, server hardening, Cisco, Ubiquiti, MikroTik</td>
+  </tr>
+  <tr>
+    <td><b>Web and custom software</b><br/>Websites, web apps and automation in Python and JavaScript</td>
+    <td><b>Business IT</b><br/>Email and Office 365, web hosting, ongoing server management</td>
+  </tr>
+</table>
 
 ## Open source contributions
 
