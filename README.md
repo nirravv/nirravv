@@ -1,15 +1,6 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=nirravv.nirravv" alt="visitor count" />
+<p align="center"><img src="assets/header.svg" width="100%" alt="Nirav Chaudhari, IT solutions specialist and developer in Canada" /></p>
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+there+%F0%9F%91%8B;I'm+Nirav" alt="Hi there, I'm Nirav" />
-</h1>
-
-<h3 align="center">IT solutions specialist and developer based in Canada 🇨🇦</h3>
-
-<p align="center">
-  I build and run reliable infrastructure, secure systems and custom software.<br/>
-  Available for projects at <a href="https://niravc.com"><b>niravc.com</b></a>
-</p>
+<p align="center">I build and run reliable infrastructure, secure systems and custom software.<br/>Available for projects at <a href="https://niravc.com"><b>niravc.com</b></a></p>
 
 <p align="center">
   <a href="https://niravc.com"><img src="assets/portfolio.svg" alt="Portfolio: niravc.com" /></a>
@@ -17,19 +8,27 @@
   <a href="mailto:nirravv@icloud.com"><img src="assets/email.svg" alt="Email" /></a>
 </p>
 
----
+## What I do
+
+| | |
+| --- | --- |
+| **Infrastructure and cloud**<br/>Linux and Windows servers, Docker, Kubernetes, AWS, Azure, GCP | **Security and networks**<br/>Firewalls, VPNs, server hardening, Cisco, Ubiquiti, MikroTik |
+| **Web and custom software**<br/>Websites, web apps and automation in Python and JavaScript | **Business IT**<br/>Email and Office 365, web hosting, ongoing server management |
 
 ## Open source contributions
 
 My fixes and features have been accepted into projects used by thousands of developers.
 
-| Project | What I changed | Merged |
-| --- | --- | --- |
-| [**Ollama**](https://github.com/ollama/ollama)<br/>⭐ 191k+ | App updates now download straight to disk instead of holding the whole installer in memory | [#20917](https://github.com/ollama/ollama/pull/20917) |
-| [**hashcat**](https://github.com/hashcat/hashcat)<br/>⭐ 27k+ | Fixed brain sockets staying open on Windows, which used up every server client slot on long runs | [#5225](https://github.com/hashcat/hashcat/pull/5225) |
-| [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox)<br/>⭐ 18k+ | The CLI now rejects a timeout below the server minimum instead of saving a setting that breaks later | [#4232](https://github.com/opensandbox-group/OpenSandbox/pull/4232) |
-| [**vfox**](https://github.com/version-fox/vfox)<br/>⭐ 4k+ | PowerShell tab completion no longer executes what you have typed | [#1143](https://github.com/version-fox/vfox/pull/1143) |
-| [**vfox**](https://github.com/version-fox/vfox) | `vfox info` now shows what a plugin declares: license, minimum version and hooks | [#1150](https://github.com/version-fox/vfox/pull/1150) |
+<!-- contributions:start -->
+<p align="center"><img src="assets/stats.svg" width="100%" alt="5 merged pull requests, 4 open source projects, 241k+ combined GitHub stars" /></p>
+
+| | Project | What I changed | Merged |
+| :---: | --- | --- | --- |
+| <img src="https://github.com/ollama.png?size=64" width="32" alt="" /> | [**ollama**](https://github.com/ollama/ollama)<br/>⭐ 191k+ | App updates now download straight to disk instead of holding the whole installer in memory | [#20917](https://github.com/ollama/ollama/pull/20917) |
+| <img src="https://github.com/hashcat.png?size=64" width="32" alt="" /> | [**hashcat**](https://github.com/hashcat/hashcat)<br/>⭐ 27k+ | Fixed brain sockets staying open on Windows, which used up every server client slot on long runs | [#5225](https://github.com/hashcat/hashcat/pull/5225) |
+| <img src="https://github.com/opensandbox-group.png?size=64" width="32" alt="" /> | [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox)<br/>⭐ 18k+ | The CLI now rejects a timeout below the server minimum instead of saving a setting that breaks later | [#4232](https://github.com/opensandbox-group/OpenSandbox/pull/4232) |
+| <img src="https://github.com/version-fox.png?size=64" width="32" alt="" /> | [**vfox**](https://github.com/version-fox/vfox)<br/>⭐ 4k+ | `vfox info` now shows what a plugin declares: license, minimum version and hooks<br/><br/>PowerShell tab completion no longer executes what you have typed | [#1150](https://github.com/version-fox/vfox/pull/1150)<br/><br/>[#1143](https://github.com/version-fox/vfox/pull/1143) |
+<!-- contributions:end -->
 
 [See all my pull requests →](https://github.com/search?q=author%3Anirravv+is%3Apr+-user%3Anirravv&type=pullrequests)
 

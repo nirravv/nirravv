@@ -1,0 +1,7 @@
+{
+  "ollama/ollama#20917": "App updates now download straight to disk instead of holding the whole installer in memory",
+  "hashcat/hashcat#5225": "Fixed brain sockets staying open on Windows, which used up every server client slot on long runs",
+  "opensandbox-group/OpenSandbox#4232": "The CLI now rejects a timeout below the server minimum instead of saving a setting that breaks later",
+  "version-fox/vfox#1150": "`vfox info` now shows what a plugin declares: license, minimum version and hooks",
+  "version-fox/vfox#1143": "PowerShell tab completion no longer executes what you have typed"
+}
