@@ -26,7 +26,7 @@
 My fixes and features have been accepted into projects used by thousands of developers.
 
 <!-- contributions:start -->
-<p align="center"><img src="assets/stats.svg" width="100%" alt="6 merged pull requests, 5 open source projects, 254k+ combined GitHub stars" /></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="7 merged pull requests, 6 open source projects, 264k+ combined GitHub stars" /></p>
 
 | | Project | What I changed | Merged |
 | :---: | --- | --- | --- |
@@ -34,6 +34,7 @@ My fixes and features have been accepted into projects used by thousands of deve
 | <img src="https://github.com/hashcat.png?size=64" width="32" alt="" /> | [**hashcat**](https://github.com/hashcat/hashcat)<br/>⭐ 27k+ | Fixed brain sockets staying open on Windows, which used up every server client slot on long runs | [#5225](https://github.com/hashcat/hashcat/pull/5225) |
 | <img src="https://github.com/opensandbox-group.png?size=64" width="32" alt="" /> | [**OpenSandbox**](https://github.com/opensandbox-group/OpenSandbox)<br/>⭐ 18k+ | The CLI now rejects a timeout below the server minimum instead of saving a setting that breaks later | [#4232](https://github.com/opensandbox-group/OpenSandbox/pull/4232) |
 | <img src="https://github.com/kubescape.png?size=64" width="32" alt="" /> | [**kubescape**](https://github.com/kubescape/kubescape)<br/>⭐ 12k+ | Keep manual Helm guidance for fixes that need a user value | [#7567](https://github.com/kubescape/kubescape/pull/7567) |
+| <img src="https://github.com/LearningCircuit.png?size=64" width="32" alt="" /> | [**local-deep-research**](https://github.com/LearningCircuit/local-deep-research)<br/>⭐ 9k+ | Show the research query in token usage chart tooltips | [#11662](https://github.com/LearningCircuit/local-deep-research/pull/11662) |
 | <img src="https://github.com/version-fox.png?size=64" width="32" alt="" /> | [**vfox**](https://github.com/version-fox/vfox)<br/>⭐ 4k+ | `vfox info` now shows what a plugin declares: license, minimum version and hooks<br/><br/>PowerShell tab completion no longer executes what you have typed | [#1150](https://github.com/version-fox/vfox/pull/1150)<br/><br/>[#1143](https://github.com/version-fox/vfox/pull/1143) |
 <!-- contributions:end -->
 
